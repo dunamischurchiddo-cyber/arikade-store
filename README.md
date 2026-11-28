@@ -1,0 +1,2 @@
+# arikade-store
+gitignore
